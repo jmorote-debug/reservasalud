@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E047 · repo=jmorote-debug/reservasalud · rama=docs/ia-y-evidencias · commit=65f3e26 · hora=2026-12-11T17:28:49Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/jmorote-debug/reservasalud/rulesets
+
+[{"id":29295393,"name":"main protegida","target":"branch","source_type":"Repository","source":"jmorote-debug/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5Y-9l3zgG_AyE","_links":{"self":{"href":"https://api.github.com/repos/jmorote-debug/reservasalud/rulesets/29295393"},"html":{"href":"https://github.com/jmorote-debug/reservasalud/rules/29295393"}},"created_at":"2026-12-11T17:21:48.117+01:00","updated_at":"2026-12-11T17:21:48.161+01:00"}]
+== CÓDIGO DE SALIDA: 0
