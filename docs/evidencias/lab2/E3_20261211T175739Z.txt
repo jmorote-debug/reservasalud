@@ -1,0 +1,53 @@
+== EVIDENCIA E3 · alumno=E047 · repo=jmorote-debug/reservasalud · rama=docs/bitacora-sesion-1 · commit=a4b743d · hora=2026-12-11T17:57:39Z
+== QUÉ DEMUESTRA: Reserva creada, historial y SMS en Mailpit
+== ORDEN: python3 /tmp/reservasalud_e3_runner.py
+
+=== RESERVA DE DERMATOLOGIA ===
+Dermatología (HTTP 201)
+{
+  "id": 1,
+  "profesional": "Dr. Pablo Santos",
+  "especialidad": "dermatologia",
+  "inicio": "2026-12-14T10:00:00",
+  "fin": "2026-12-14T10:30:00"
+}
+=== HISTORIAL DERMATOLOGIA ===
+HTTP 200
+[
+  {
+    "id": 1,
+    "profesional": "Dr. Pablo Santos",
+    "especialidad": "dermatologia",
+    "inicio": "2026-12-14T10:00:00",
+    "fin": "2026-12-14T10:30:00",
+    "estado": "activa"
+  }
+]
+=== RESERVA DE CARDIOLOGIA ===
+Cardiología (HTTP 201)
+{
+  "id": 2,
+  "profesional": "Dra. Lucía Ferrer",
+  "especialidad": "cardiologia",
+  "inicio": "2026-12-15T11:00:00",
+  "fin": "2026-12-15T11:45:00"
+}
+=== HISTORIAL CARDIOLOGIA ===
+HTTP 200
+[
+  {
+    "id": 2,
+    "profesional": "Dra. Lucía Ferrer",
+    "especialidad": "cardiologia",
+    "inicio": "2026-12-15T11:00:00",
+    "fin": "2026-12-15T11:45:00",
+    "estado": "activa"
+  }
+]
+=== MAILPIT: AVISOS SMS ===
+Total de mensajes visibles: 2
+{"To": [{"Name": "", "Address": "600111444@sms.reservasalud.test"}], "Snippet": "ReservaSalud: cita de cardiologia el 15/12/2026 a las 11:00 con Dra. Lucía Ferrer. Ref. 2", "Subject": "Cita confirmada"}
+{"To": [{"Name": "", "Address": "600111333@sms.reservasalud.test"}], "Snippet": "ReservaSalud: cita de dermatologia el 14/12/2026 a las 10:00 con Dr. Pablo Santos. Ref. 1", "Subject": "Cita confirmada"}
+E3 verificada: reservas, historiales y Mailpit
+
+== CÓDIGO DE SALIDA: 0
