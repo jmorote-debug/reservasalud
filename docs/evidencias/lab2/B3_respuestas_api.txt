@@ -1,0 +1,4 @@
+Especialidad desconocida | HTTP 422 | {"detail":"Especialidad desconocida"}
+Teléfono incorrecto | HTTP 422 | {"detail":"Teléfono no válido"}
+Reserva en fin de semana | HTTP 422 | {"detail":"La consulta no abre en fin de semana"}
+Tres rechazos de prueba comprobados.
