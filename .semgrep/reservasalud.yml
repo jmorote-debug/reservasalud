@@ -1,0 +1,14 @@
+# Regla Semgrep de la Parte I.3: se prueba con un PR temporal.
+rules:
+  - id: sql-construida-con-cadenas
+    languages: [python]
+    severity: ERROR
+    message: >-
+      SQL construido concatenando o formateando cadenas: riesgo de inyección SQL
+      (CWE-89). Pasad los valores como parámetros con nombre.
+    metadata:
+      cwe: "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"
+      plan_acs: "§8 Seguridad · vulnerabilidad alta: corregir en 7 días"
+    patterns:
+      - pattern: sqlalchemy.text($CONSULTA, ...)
+      - pattern-not: sqlalchemy.text("...", ...)
