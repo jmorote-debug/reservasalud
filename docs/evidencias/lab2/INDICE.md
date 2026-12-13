@@ -15,3 +15,8 @@
 | E10b | Pruebas unitarias en verde con Docker de ReservaSalud parado | [E10b_20261213T152610Z.txt](E10b_20261213T152610Z.txt) | `310085b` |  |
 | E11a | Prueba de fuego: contratos de importación rotos | [E11a_20261213T153420Z.txt](E11a_20261213T153420Z.txt) | `18ee7de` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261213T153421Z.txt](E11b_20261213T153421Z.txt) | `18ee7de` |  |
+| E12a | G0: Gitleaks bloquea un secreto falso | [E12a_20261213T155747Z.txt](E12a_20261213T155747Z.txt) | `9415f3d` |  |
+| E12b | G0: import-linter bloquea un import prohibido | [E12b_20261213T155748Z.txt](E12b_20261213T155748Z.txt) | `9415f3d` |  |
+| E12b | G0: import-linter detecta importacion prohibida | [E12b_20261213T155912Z.txt](E12b_20261213T155912Z.txt) | `9415f3d` |  |
+
+> **Nota E12b:** la primera ejecución `E12b_20261213T155748Z.txt` fue bloqueada por Ruff; la evidencia válida del bloqueo de arquitectura es `E12b_20261213T155912Z.txt`, donde import-linter detecta dos contratos incumplidos.

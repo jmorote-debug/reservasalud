@@ -1,0 +1,29 @@
+== EVIDENCIA E12b · alumno=E047 · repo=jmorote-debug/reservasalud · rama=ci/gates-g0-g2 · commit=9415f3d · hora=2026-12-13T15:57:48Z
+== QUÉ DEMUESTRA: G0: import-linter bloquea un import prohibido
+== ORDEN: git commit -m test: import prohibido
+
+[WARNING] Unstaged files detected.
+[INFO] Stashing unstaged files to /home/jorge/.cache/pre-commit/patch1797177468-17828.
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+ruff check...............................................................Failed
+- hook id: ruff-check
+- files were modified by this hook
+
+Found 1 error (1 fixed, 0 remaining).
+
+ruff format..............................................................Failed
+- hook id: ruff-format
+- files were modified by this hook
+
+1 file reformatted
+
+Detect hardcoded secrets.................................................Passed
+Contratos de arquitectura (import-linter)................................Passed
+[INFO] Restored changes from /home/jorge/.cache/pre-commit/patch1797177468-17828.
+
+== CÓDIGO DE SALIDA: 1
