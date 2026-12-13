@@ -8,3 +8,4 @@
 | E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261211T175739Z.txt](E3_20261211T175739Z.txt) | `a4b743d` |  |
 | E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261213T140844Z.txt](E5_20261213T140844Z.txt) | `a4b743d` |  |
 | E4 | Línea base de SonarQube Cloud en main | [E4_20261213T142010Z.txt](E4_20261213T142010Z.txt) | `a4b743d` |  |
+| E6 | 33 pruebas de caracterización superadas con pytest | [E6_caracterizacion.txt](E6_caracterizacion.txt) | Pendiente de commit | PR pendiente |

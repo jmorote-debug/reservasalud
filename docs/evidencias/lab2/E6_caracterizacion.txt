@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/jorge/reservasalud/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/jorge/reservasalud
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, anyio-4.16.0, cov-7.1.0
+collecting ... collected 33 items
+
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_con_antelacion_devuelve_204_y_sms PASSED [  3%]
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_dos_veces_409 PASSED [  6%]
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_cita_inexistente_404 PASSED [  9%]
+tests/caracterizacion/test_cancelar_historial.py::test_cancelar_libera_hueco PASSED [ 12%]
+tests/caracterizacion/test_cancelar_historial.py::test_historial_ordenado_y_con_estado PASSED [ 15%]
+tests/caracterizacion/test_cancelar_historial.py::test_historial_telefono_desconocido_vacio PASSED [ 18%]
+tests/caracterizacion/test_cancelar_historial.py::test_catalogo_tres_especialidades_y_duraciones PASSED [ 21%]
+tests/caracterizacion/test_ejemplo_reservar.py::test_reservar_dermatologia_asigna_primer_profesional_y_envia_sms PASSED [ 24%]
+tests/caracterizacion/test_horario.py::test_limites_horario[07:45] PASSED [ 27%]
+tests/caracterizacion/test_horario.py::test_limites_horario[08:00] PASSED [ 30%]
+tests/caracterizacion/test_horario.py::test_limites_horario[08:15] PASSED [ 33%]
+tests/caracterizacion/test_horario.py::test_limites_horario[09:00] PASSED [ 36%]
+tests/caracterizacion/test_horario.py::test_limites_horario[19:15] PASSED [ 39%]
+tests/caracterizacion/test_horario.py::test_limites_horario[19:30] PASSED [ 42%]
+tests/caracterizacion/test_horario.py::test_limites_horario[19:45] PASSED [ 45%]
+tests/caracterizacion/test_horario.py::test_limites_horario[07:59] PASSED [ 48%]
+tests/caracterizacion/test_horario.py::test_limites_horario[08:01] PASSED [ 51%]
+tests/caracterizacion/test_horario.py::test_limites_horario[19:31] PASSED [ 54%]
+tests/caracterizacion/test_horario.py::test_limites_horario[20:00] PASSED [ 57%]
+tests/caracterizacion/test_horario.py::test_fin_de_semana_422 PASSED     [ 60%]
+tests/caracterizacion/test_horario.py::test_cardiologia_a_1930_termina_a_2015_y_es_aceptada PASSED [ 63%]
+tests/caracterizacion/test_reservar.py::test_cardiologia_dura_45_minutos PASSED [ 66%]
+tests/caracterizacion/test_reservar.py::test_misma_hora_asigna_profesional_siguiente PASSED [ 69%]
+tests/caracterizacion/test_reservar.py::test_sin_profesionales_libres_409_y_sin_sms_extra PASSED [ 72%]
+tests/caracterizacion/test_reservar.py::test_telefono_con_espacios_llega_normalizado_al_sms PASSED [ 75%]
+tests/caracterizacion/test_reservar.py::test_sms_confirmacion_exactamente_igual_al_original PASSED [ 78%]
+tests/caracterizacion/test_reservar.py::test_entradas_invalidas_422_y_sin_sms[cambios0-Especialidad desconocida] PASSED [ 81%]
+tests/caracterizacion/test_reservar.py::test_entradas_invalidas_422_y_sin_sms[cambios1-Faltan datos del paciente] PASSED [ 84%]
+tests/caracterizacion/test_reservar.py::test_entradas_invalidas_422_y_sin_sms[cambios2-Tel\xe9fono no v\xe1lido] PASSED [ 87%]
+tests/caracterizacion/test_reservar.py::test_entradas_invalidas_422_y_sin_sms[cambios3-Tel\xe9fono no v\xe1lido] PASSED [ 90%]
+tests/caracterizacion/test_reservar.py::test_entradas_invalidas_422_y_sin_sms[cambios4-Fecha no v\xe1lida] PASSED [ 93%]
+tests/caracterizacion/test_reservar.py::test_entradas_invalidas_422_y_sin_sms[cambios5-No se puede reservar en el pasado] PASSED [ 96%]
+tests/caracterizacion/test_reservar.py::test_dos_citas_cardiologia_a_1000_y_1015_van_a_la_misma_profesional PASSED [100%]
+
+============================== 33 passed in 4.73s ==============================

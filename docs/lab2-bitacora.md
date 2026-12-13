@@ -99,6 +99,25 @@ En la implementación heredada, `historial` construye la condición del teléfon
 
 ## Sesión 2 (Partes D a F)
 
+### E — Pruebas de caracterización
+
+Se ejecutaron las pruebas de caracterización sobre la implementación
+heredada de ReservaSalud, utilizando PostgreSQL y Mailpit en Docker.
+
+**Resultado:** 33 pruebas superadas, 0 fallidas, en 4,73 segundos.
+
+Se comprobaron reservas, cancelaciones, restricciones horarias,
+asignación de profesionales, historial, validaciones y avisos.
+
+Ruff confirmó que los archivos de pruebas cumplen las reglas de
+análisis estático y formato configuradas.
+
+La ejecución constituye una línea base de comportamiento para
+comparar posteriores refactorizaciones. No implica una cobertura
+del 100 % ni acredita la ausencia de vulnerabilidades.
+
+**Evidencia:** [E6](evidencias/lab2/E6_caracterizacion.txt).
+
 ## Sesión 3 (Partes G y H)
 
 ## Sesión 4 (Partes I y J)
