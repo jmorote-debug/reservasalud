@@ -1,0 +1,12 @@
+E15 - Publicación final del Laboratorio 2
+alumno=E047 lab=2
+Fecha UTC: 20261213T163533Z
+Release: https://github.com/jmorote-debug/reservasalud/releases/tag/v1.0.0
+Etiqueta: v1.0.0
+Commit de main al registrar E15: edf0b3a19ad00e302bae791a2e6c0c8468d9cc89
+Paquete: evidencias-lab2-E047.tar.gz
+Checksum: evidencias-lab2-E047.tar.gz.sha256
+Verificación SHA-256: OK
+Adjuntos comprobados mediante GitHub CLI.
+Nota: E15 se incorpora posteriormente a la Release, según el procedimiento de entrega.
+Limitación: E14 no acredita todos los ensayos de rechazo E14a/b/c.
