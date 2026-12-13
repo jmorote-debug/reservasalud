@@ -1,0 +1,54 @@
+== EVIDENCIA E12b · alumno=E047 · repo=jmorote-debug/reservasalud · rama=ci/gates-g0-g2 · commit=9415f3d · hora=2026-12-13T15:59:12Z
+== QUÉ DEMUESTRA: G0: import-linter detecta importacion prohibida
+== ORDEN: pre-commit run import-linter --files src/citas_api/dominio/modelos.py
+
+Contratos de arquitectura (import-linter)................................Failed
+- hook id: import-linter
+- exit code: 1
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 24 files, 33 dependencies.
+-----------------------------------
+
+Capas: api > adaptadores > aplicacion > dominio KEPT
+El dominio no conoce frameworks ni infraestructura BROKEN
+Los casos de uso solo hablan con puertos, no con tecnología BROKEN
+
+Contracts: 1 kept, 2 broken.
+
+
+----------------
+Broken contracts
+----------------
+
+El dominio no conoce frameworks ni infraestructura
+--------------------------------------------------
+
+citas_api.dominio is not allowed to import sqlalchemy:
+
+-   citas_api.dominio.modelos -> sqlalchemy (l.76)
+
+
+Los casos de uso solo hablan con puertos, no con tecnología
+-----------------------------------------------------------
+
+citas_api.aplicacion is not allowed to import sqlalchemy:
+
+-   citas_api.aplicacion.citas -> citas_api.dominio.modelos (l.5)
+    citas_api.dominio.modelos -> sqlalchemy (l.76)
+
+
+== CÓDIGO DE SALIDA: 1
