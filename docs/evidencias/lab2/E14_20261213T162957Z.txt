@@ -1,0 +1,22 @@
+E14 - Comprobación real de gates y revisión
+alumno=E047 lab=2
+Esta evidencia NO acredita los rechazos E14a/E14b/E14c.
+Documenta exclusivamente los controles y revisiones observados.
+El ruleset consultado inicialmente exigía 0 aprobaciones.
+
+=== Checks PR #24 ===
+Exit code: 0
+G1 · Build, estilo, arquitectura y pruebas	pass	41s	https://github.com/jmorote-debug/reservasalud/actions/runs/49134071395/job/151143673617
+G1 · SAST (Semgrep)	pass	25s	https://github.com/jmorote-debug/reservasalud/actions/runs/49134071395/job/151143673407
+G1 · SCA (Trivy)	pass	15s	https://github.com/jmorote-debug/reservasalud/actions/runs/49134071395/job/151143673826
+G2 · SonarQube Cloud (Sonar way)	pass	42s	https://github.com/jmorote-debug/reservasalud/actions/runs/49134071395/job/151143918221
+SonarCloud	pass	2s	https://github.com/jmorote-debug/reservasalud/runs/151144128513
+SonarCloud Code Analysis	pass	20s	https://sonarcloud.io/dashboard?id=jmorote-debug_reservasalud&pullRequest=24
+
+=== Revisiones PR #24 ===
+Exit code: 0
+{"reviewRequests":[{"__typename":"User","login":"EnriqueBDeL"}],"reviews":[]}
+
+=== Ruleset main ===
+Exit code: 0
+{"id":29295393,"name":"main protegida","target":"branch","source_type":"Repository","source":"jmorote-debug/reservasalud","enforcement":"active","conditions":{"ref_name":{"exclude":[],"include":["~DEFAULT_BRANCH"]}},"rules":[{"type":"deletion"},{"type":"non_fast_forward"},{"type":"pull_request","parameters":{"required_approving_review_count":0,"dismiss_stale_reviews_on_push":false,"required_reviewers":[],"require_code_owner_review":false,"require_last_push_approval":false,"required_review_thread_resolution":false,"require_extra_approval_for_unattributed_changes":true,"allowed_merge_methods":["merge","squash","rebase"]}}],"node_id":"RRS_lACqUmVwb3NpdG9yec5Y-9l3zgG_AyE","created_at":"2026-12-11T17:21:48.117+01:00","updated_at":"2026-12-11T17:21:48.161+01:00","bypass_actors":[],"current_user_can_bypass":"never","_links":{"self":{"href":"https://api.github.com/repos/jmorote-debug/reservasalud/rulesets/29295393"},"html":{"href":"https://github.com/jmorote-debug/reservasalud/rules/29295393"}}}
