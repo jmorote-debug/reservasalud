@@ -1,0 +1,34 @@
+== EVIDENCIA E10b · alumno=E047 · repo=jmorote-debug/reservasalud · rama=test/dobles-unitarios · commit=310085b · hora=2026-12-13T15:26:10Z
+== QUÉ DEMUESTRA: Pruebas unitarias en verde con Docker de ReservaSalud parado
+== ORDEN: bash -c docker compose ps; pytest -m "not caracterizacion" -v
+
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/jorge/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/jorge/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.14.10, anyio-4.16.0, cov-7.1.0
+collecting ... collected 50 items / 34 deselected / 16 selected
+
+tests/unit/test_api.py::test_cita_inexistente_se_traduce_a_http_404 PASSED [  6%]
+tests/unit/test_api.py::test_datos_invalidos_se_traducen_a_http_422 PASSED [ 12%]
+tests/unit/test_api.py::test_el_cliente_de_pruebas_no_necesita_crear_motor_sql PASSED [ 18%]
+tests/unit/test_casos_de_uso.py::test_reserva_asigna_primer_profesional_y_notifica PASSED [ 25%]
+tests/unit/test_casos_de_uso.py::test_segunda_reserva_a_la_misma_hora_pasa_a_siguiente PASSED [ 31%]
+tests/unit/test_casos_de_uso.py::test_sin_profesionales_libres_409_sin_sms_extra PASSED [ 37%]
+tests/unit/test_casos_de_uso.py::test_cancelar_cita_inexistente PASSED   [ 43%]
+tests/unit/test_casos_de_uso.py::test_cancelar_cita_pasada PASSED        [ 50%]
+tests/unit/test_casos_de_uso.py::test_limite_cancelacion_24h[24h+1m] PASSED [ 56%]
+tests/unit/test_casos_de_uso.py::test_limite_cancelacion_24h[exactamente-24h] PASSED [ 62%]
+tests/unit/test_casos_de_uso.py::test_limite_cancelacion_24h[23h59m] PASSED [ 68%]
+tests/unit/test_casos_de_uso.py::test_cancelar_dos_veces PASSED          [ 75%]
+tests/unit/test_casos_de_uso.py::test_cancelar_libera_hueco PASSED       [ 81%]
+tests/unit/test_casos_de_uso.py::test_historial_normaliza_espacios PASSED [ 87%]
+tests/unit/test_casos_de_uso.py::test_validacion_especialidad_no_envia_sms PASSED [ 93%]
+tests/unit/test_casos_de_uso.py::test_reservar_cardio_1015_hereda_solapamiento_no_detectado PASSED [100%]
+
+====================== 16 passed, 34 deselected in 0.36s =======================
+
+== CÓDIGO DE SALIDA: 0

@@ -1,0 +1,18 @@
+== EVIDENCIA E10a · alumno=E047 · repo=jmorote-debug/reservasalud · rama=test/dobles-unitarios · commit=310085b · hora=2026-12-13T15:25:50Z
+== QUÉ DEMUESTRA: Medición: cinco ejecuciones de cada suite
+== ORDEN: bash scripts/medir_suites.sh
+
+34 passed, 16 deselected in 4.96s
+34 passed, 16 deselected in 2.76s
+34 passed, 16 deselected in 2.77s
+34 passed, 16 deselected in 2.78s
+34 passed, 16 deselected in 2.76s
+16 passed, 34 deselected in 0.35s
+16 passed, 34 deselected in 0.36s
+16 passed, 34 deselected in 0.35s
+16 passed, 34 deselected in 0.36s
+16 passed, 34 deselected in 0.40s
+car 34 pruebas · media 2.853 s · 83.9 ms/prueba
+uni 16 pruebas · media 0.024 s · 1.5 ms/prueba
+
+== CÓDIGO DE SALIDA: 0
