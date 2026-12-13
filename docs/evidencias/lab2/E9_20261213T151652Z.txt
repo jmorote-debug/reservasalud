@@ -1,0 +1,14 @@
+== EVIDENCIA E9 · alumno=E047 · repo=jmorote-debug/reservasalud · rama=refactor/puertos-y-adaptadores · commit=aa8bc63 · hora=2026-12-13T15:16:52Z
+== QUÉ DEMUESTRA: Refactorización por pasos y caracterización en verde sin el servicio heredado
+== ORDEN: bash -c git log --oneline main..HEAD; ls src/citas_api/servicio_citas.py 2>&1; pytest -m caracterizacion -q
+
+aa8bc63 refactor: retirar ServicioCitas tras migrar a puertos y adaptadores
+180da9a refactor(api): crear raíz de composición FastAPI
+c53511a refactor(adaptadores): aislar PostgreSQL, SMTP y reloj
+6abc0d0 refactor(aplicacion): extraer casos de uso con dependencias inyectadas
+58909b8 refactor(dominio): separar modelos, errores y puertos
+ls: cannot access 'src/citas_api/servicio_citas.py': No such file or directory
+..................................                                       [100%]
+34 passed in 2.73s
+
+== CÓDIGO DE SALIDA: 0
