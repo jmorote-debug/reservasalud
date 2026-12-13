@@ -1,21 +1,36 @@
-# ADR-0003: Retirar la dependencia python-multipart no utilizada
+# ADR-0003: Retirar python-multipart no utilizado
 
 - **Estado:** propuesta
-- **Fecha:** [REDACTA FECHA]
-- **Decisores:** [REDACTA]
+- **Fecha:** 2026-12-13
+- **Decisores:** equipo de desarrollo
 
 ## Contexto
-[REDACTA usando E13a y los avisos REALES de Trivy y Dependabot; cita las CVE verificadas, no supongas que son exactamente 4 si cambió el resultado. Comprueba con grep si existen `Form`/`UploadFile` en src.]
+
+La dependencia python-multipart se incorporó para una funcionalidad aplazada de subida de justificantes médicos.
+
+No se han encontrado usos de Form, File, UploadFile ni multipart en el código y las pruebas.
+
+Dependabot actualizó la dependencia de la versión 0.0.17 a la 0.0.31 el 11 de diciembre de 2026.
+
+El análisis de Trivy realizado sobre requirements.txt detectó cero vulnerabilidades con los filtros configurados.
+
+Por tanto, el fallo de seguridad previsto en el guion no se reprodujo. No se registra una evidencia E13a ficticia.
 
 ## Opciones consideradas
-1. Actualizar a una versión sin las CVE.
-2. Eliminar si no hay usos del paquete.
-3. Aceptar temporalmente el riesgo y documentar excepción formal.
+
+1. Mantener la dependencia actualizada.
+2. Retirar la dependencia hasta que la funcionalidad sea necesaria.
+3. Aceptar temporalmente vulnerabilidades conocidas mediante una excepción.
 
 ## Decisión
-[REDACTA por qué tu equipo elige eliminar la dependencia no utilizada.]
+
+Se propone retirar python-multipart porque no se utiliza actualmente.
+
+La retirada reduce dependencias directas y superficie de mantenimiento sin modificar las funcionalidades implementadas.
 
 ## Consecuencias
-- Positivas: [menos superficie de ataque, cierre de CVE].
-- Negativas/riesgos: [si un nuevo endpoint usa formularios, habrá que reintroducir el paquete con versión segura].
-- Indicador: [G1 Trivy verde, tests en verde y Dependabot actualizado].
+
+- Positivas: menos dependencias y menor superficie de ataque.
+- Negativas: si se implementan formularios multipart, habrá que incorporar nuevamente una versión segura.
+- Verificación: pruebas automatizadas, Trivy y Quality Gates en verde.
+- Evidencias: historial de Dependabot y ejecución de GitHub Actions #49131353927.
