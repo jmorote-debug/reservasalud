@@ -11,3 +11,5 @@
 | E6 | 33 pruebas de caracterización superadas con pytest | [E6_caracterizacion.txt](E6_caracterizacion.txt) | Pendiente de commit | PR pendiente |
 | E7 | Corrección y regresión de seguridad | [Resumen](E7_seguridad_resumen.md) | Pendiente | Pendiente |
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261213T151652Z.txt](E9_20261213T151652Z.txt) | `aa8bc63` |  |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261213T152550Z.txt](E10a_20261213T152550Z.txt) | `310085b` |  |
+| E10b | Pruebas unitarias en verde con Docker de ReservaSalud parado | [E10b_20261213T152610Z.txt](E10b_20261213T152610Z.txt) | `310085b` |  |
