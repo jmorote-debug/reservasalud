@@ -31,3 +31,7 @@ E13b: [E13b_20261213T161734Z.txt](E13b_20261213T161734Z.txt) - cuatro jobs de CI
 ### E14 - Estado real de G1/G2/G3
 
 [E14_20261213T162957Z.txt](E14_20261213T162957Z.txt): comprobación de checks y revisión. No sustituye los ensayos de rechazo exigidos por E14a/b/c.
+
+### E15 - Entrega final
+
+[E15_20261213T163533Z.txt](E15_20261213T163533Z.txt): Release [v1.0.0](https://github.com/jmorote-debug/reservasalud/releases/tag/v1.0.0), paquete y suma SHA-256 verificados.
