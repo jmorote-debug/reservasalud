@@ -26,3 +26,4 @@
 E13a: no se produjo fallo real de Trivy; Dependabot habia actualizado previamente la dependencia.
 
 E13b: [E13b_20261213T161734Z.txt](E13b_20261213T161734Z.txt) - cuatro jobs de CI superados en PR #23.
+| E8 | Revisión estructural y auditoría de IA | [E8_revision-ia.md](E8_revision-ia.md) | Ver PR de cierre | [Auditoría](../../revision-estructural.md) |

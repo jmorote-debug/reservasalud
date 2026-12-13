@@ -1,3 +1,6 @@
+== Evidencia · alumno=E047 · lab=2 · Cuatro jobs de CI superados
+== Metadatos de trazabilidad añadidos en cierre; el registro original se conserva a continuación.
+
 E13b - Cuatro controles G1/G2 superados
 Commit: 7a71a73366f8a7aa8bd33002f667d6a8d3ceeb97
 Ejecucion: https://github.com/jmorote-debug/reservasalud/actions/runs/49132753076
