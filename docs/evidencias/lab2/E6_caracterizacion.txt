@@ -1,3 +1,6 @@
+== Evidencia · alumno=E047 · lab=2 · Pruebas de caracterización
+== Metadatos de trazabilidad añadidos en cierre; el registro original se conserva a continuación.
+
 ============================= test session starts ==============================
 platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/jorge/reservasalud/.venv/bin/python
 cachedir: .pytest_cache

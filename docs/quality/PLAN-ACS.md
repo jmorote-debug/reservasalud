@@ -15,6 +15,19 @@ El plan pretende reducir defectos, evitar divulgación de datos y permitir evolu
 
 Objetivos iniciales: ninguna vulnerabilidad crítica o alta nueva sin resolver en código modificado; regresiones funcionales bloqueantes igual a cero antes de fusionar; trazabilidad de cambios mediante issue, PR y evidencia. Son criterios propuestos que deben validarse y automatizarse progresivamente.
 
+## 1.1 Requisitos de calidad medibles · Lab 2
+
+Los valores siguientes son criterios de aceptación; no se consideran
+alcanzados sin evidencias de ejecución.
+
+| ID | Requisito | Métrica y umbral | Verificación |
+|---|---|---|---|
+| RC-1 | Regresión funcional | 0 pruebas fallidas antes de fusionar | `pytest -q` en CI |
+| RC-2 | Independencia arquitectónica | 3 contratos cumplidos, 0 rotos | `lint-imports` |
+| RC-3 | Seguridad de dependencias | 0 vulnerabilidades HIGH/CRITICAL detectadas bajo los filtros configurados | Trivy en GitHub Actions |
+| RC-4 | Seguridad de secretos | 0 secretos detectados en los cambios | Gitleaks en pre-commit |
+| RC-5 | Calidad del código | 0 errores Ruff y Quality Gate de Sonar aprobado | Ruff y SonarQube Cloud |
+
 ## 2. Marco normativo · Lab 2
 
 - **RGPD y LOPDGDD:** una aplicación que trate datos reales de pacientes requiere base jurídica adecuada, minimización, control de acceso, confidencialidad, retención definida y medidas técnicas y organizativas; la información de salud es una categoría especial del RGPD. El caso académico usa datos ficticios. El despliegue real requiere evaluación jurídica y, cuando proceda, evaluación de impacto.
