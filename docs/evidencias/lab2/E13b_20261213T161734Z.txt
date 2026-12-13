@@ -1,0 +1,12 @@
+E13b - Cuatro controles G1/G2 superados
+Commit: 7a71a73366f8a7aa8bd33002f667d6a8d3ceeb97
+Ejecucion: https://github.com/jmorote-debug/reservasalud/actions/runs/49132753076
+
+G1 · SAST (Semgrep): success
+G1 · Build, estilo, arquitectura y pruebas: success
+G1 · SCA (Trivy): success
+G2 · SonarQube Cloud (Sonar way): success
+
+E13a: no se obtuvo un fallo de Trivy.
+Dependabot actualizo python-multipart antes del analisis.
+La version actualizada obtuvo cero vulnerabilidades detectadas.

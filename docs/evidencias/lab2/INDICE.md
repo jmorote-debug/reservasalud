@@ -20,3 +20,9 @@
 | E12b | G0: import-linter detecta importacion prohibida | [E12b_20261213T155912Z.txt](E12b_20261213T155912Z.txt) | `9415f3d` |  |
 
 > **Nota E12b:** la primera ejecución `E12b_20261213T155748Z.txt` fue bloqueada por Ruff; la evidencia válida del bloqueo de arquitectura es `E12b_20261213T155912Z.txt`, donde import-linter detecta dos contratos incumplidos.
+
+### E13 - Integracion continua
+
+E13a: no se produjo fallo real de Trivy; Dependabot habia actualizado previamente la dependencia.
+
+E13b: [E13b_20261213T161734Z.txt](E13b_20261213T161734Z.txt) - cuatro jobs de CI superados en PR #23.
