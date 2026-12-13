@@ -10,3 +10,4 @@
 | E4 | Línea base de SonarQube Cloud en main | [E4_20261213T142010Z.txt](E4_20261213T142010Z.txt) | `a4b743d` |  |
 | E6 | 33 pruebas de caracterización superadas con pytest | [E6_caracterizacion.txt](E6_caracterizacion.txt) | Pendiente de commit | PR pendiente |
 | E7 | Corrección y regresión de seguridad | [Resumen](E7_seguridad_resumen.md) | Pendiente | Pendiente |
+| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261213T151652Z.txt](E9_20261213T151652Z.txt) | `aa8bc63` |  |
